@@ -1,4 +1,6 @@
 'use client'
+// 수정: Auto — 2026-12-01 02:02 (예상 잔액 금액 살짝 크게)
+// 수정: Auto — 2026-12-01 02:01 (상단 잔액 입력 글자 크게)
 // 수정: Auto — 2026-07-21 22:00 (관리계좌 헤더·목록)
 // 수정: Auto — 2026-07-21 21:50 (성남사랑·IBK 한 카드)
 // 수정: Auto — 2026-07-21 21:46 (IBK청약 정보 모달)
@@ -407,7 +409,7 @@ export function AccountWidget() {
               value={account.balance ?? 0}
               onCommit={commitBalance}
               disabled={saving}
-              compact
+              large
               softInput="primary"
             />
 
@@ -431,7 +433,7 @@ export function AccountWidget() {
               <Typography
                 sx={{
                   fontWeight: 800,
-                  fontSize: '0.84rem',
+                  fontSize: '0.95rem',
                   fontVariantNumeric: 'tabular-nums',
                   color: projectedLow ? 'error.main' : 'primary.dark',
                 }}
