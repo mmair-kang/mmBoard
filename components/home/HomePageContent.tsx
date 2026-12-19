@@ -1,4 +1,4 @@
-// 수정: Auto — 2026-11-06 00:45 (투자·배당 탭 좌우 여백 제거)
+// 수정: Auto — 2026-12-19 14:40 (영양제 체크 위젯 추가)
 'use client'
 // 수정: Auto — 2026-07-19 14:30 (날씨 삭제·달력 추가)
 // 수정: Auto — 2026-07-13 23:43 (자산 탭)
@@ -13,6 +13,7 @@ import { AnnualPaymentWidget } from '@/components/home/AnnualPaymentWidget'
 import { CalendarWidget } from '@/components/home/CalendarWidget'
 import { DdayWidget } from '@/components/home/DdayWidget'
 import { TodoWidget } from '@/components/home/TodoWidget'
+import { SupplementWidget } from '@/components/home/SupplementWidget'
 import { DividendWidget } from '@/components/home/DividendWidget'
 import { CardTabContent } from '@/components/home/CardTabContent'
 import { ManageTabOrderDialog } from '@/components/home/ManageTabOrderDialog'
@@ -40,6 +41,7 @@ function renderTabPanel(tab: ManageTabId) {
           <CalendarWidget />
           <Box sx={sxMainTabTopRow}>
             <TodoWidget />
+            <SupplementWidget />
             <DdayWidget />
           </Box>
         </Box>
